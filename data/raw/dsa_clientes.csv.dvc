@@ -1,0 +1,5 @@
+outs:
+- md5: 63cf5b1293502420c5477bb6f59c9a0f
+  size: 1901
+  hash: md5
+  path: dsa_clientes.csv

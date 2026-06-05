@@ -1,0 +1,5 @@
+outs:
+- md5: 67e7bdac844e44772484b96e5a005bfa
+  size: 1666
+  hash: md5
+  path: dsa_historico_transacoes.csv

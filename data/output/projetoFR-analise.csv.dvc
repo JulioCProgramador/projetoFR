@@ -1,0 +1,5 @@
+outs:
+- md5: 10c2ef84fc3e9a845483cfe125b2efa1
+  size: 31807
+  hash: md5
+  path: projetoFR-analise.csv

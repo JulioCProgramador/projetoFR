@@ -1,0 +1,25 @@
+# Dados (serão gerenciados pelo DVC)
+# Dados brutos (gerenciados pelo DVC)
+data/raw/*.csv
+data/output/*.csv
+# Variáveis de ambiente e senhas
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambientes virtuais
+venv/
+env/
+.conda/
+
+# Logs e temporários
+*.log
+*.tmp
+
+# Sistema operacional (Windows)
+Thumbs.db
+desktop.iniclient_secret*.json 

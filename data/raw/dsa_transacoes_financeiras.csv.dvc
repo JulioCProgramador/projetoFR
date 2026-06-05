@@ -1,0 +1,5 @@
+outs:
+- md5: 2fc3c64abff15c1460a5af0ad1b17d09
+  size: 1010
+  hash: md5
+  path: dsa_transacoes_financeiras.csv
